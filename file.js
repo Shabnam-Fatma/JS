@@ -278,6 +278,7 @@ let student = {
 for (let key in student) {
     console.log(key + " : " + student[key]);
 }
+    
 
 e. - for...of loop (for arrays and iterables) - Used to get values directly from arrays or iterables.
 let numbers = [10, 20, 30, 40];
